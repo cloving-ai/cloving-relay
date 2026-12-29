@@ -40,5 +40,8 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/cloving-ai/cloving-relay.git"
+  },
+  "overrides": {
+    "semver@7": "7.8.6"
   }
 }
